@@ -1,1 +1,3 @@
-﻿Console.WriteLine("Não sou professor");
+﻿Console.ForegroundColor = System.ConsoleColor.Magenta;
+
+Console.WriteLine("Não sou professor");
